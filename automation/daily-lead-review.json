@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "America/New_York",
   "status": "pending_user",
   "candidates": [
@@ -68,23 +68,7 @@
       "number": 4
     },
     {
-      "company": "State Street",
-      "title": "State Street’s Model Risk Management - Quantitative Analyst - 2027 Summer Internship",
-      "provisional_role_family": "Investment Model Validation / Quantitative Risk Internship",
-      "level": "Summer 2027 internship",
-      "location": "Boston, MA",
-      "remote_policy": "Boston based; arrangement not stated",
-      "official_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-s-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801342",
-      "posted_date": "Posted 2026-11-20; employer posting indexed as open 2026-12-01; deadline 2026-12-01",
-      "priority": "High",
-      "resume_route": "Risk",
-      "fit_summary": "Model validation across asset allocation, liquidity, market risk and stress testing aligns with quantitative risk coursework and financial-modeling projects.",
-      "eligibility_sponsorship_notes": "The official careers listing confirms a separate requisition R-801342 from the governance-focused R-801343. Confirm exact student cohort, CPT and future sponsorship policy.",
-      "recommended_next_action": "Review model-validation requirements promptly; employer deadline is December 1. Confirm CPT and future sponsorship before applying.",
-      "number": 5
-    },
-    {
-      "number": 6,
+      "number": 5,
       "company": "Federal Home Loan Bank of Dallas",
       "title": "2027 Summer Capital Markets Intern",
       "provisional_role_family": "Capital Markets / Trading Analytics Internship",
@@ -100,7 +84,7 @@
       "recommended_next_action": "Review trading-desk curriculum and confirm CPT and sponsorship before any application."
     },
     {
-      "number": 7,
+      "number": 6,
       "company": "Federal Home Loan Bank of Dallas",
       "title": "Market Risk Intern",
       "provisional_role_family": "Market Risk / Financial Risk Analytics Internship",
@@ -116,7 +100,7 @@
       "recommended_next_action": "Prioritize for direct market-risk analytics experience."
     },
     {
-      "number": 8,
+      "number": 7,
       "company": "Federal Home Loan Bank of Indianapolis",
       "title": "Market Risk Intern",
       "provisional_role_family": "Market Risk / Valuation Analytics Internship",
@@ -132,7 +116,7 @@
       "recommended_next_action": "Prioritize for hands-on valuation and market-risk analytics."
     },
     {
-      "number": 9,
+      "number": 8,
       "company": "Federal Home Loan Bank of Indianapolis",
       "title": "Model Risk Intern",
       "provisional_role_family": "Quantitative Model Risk / Validation Internship",
@@ -148,24 +132,24 @@
       "recommended_next_action": "Review model-validation responsibilities and confirm summer CPT eligibility."
     },
     {
-      "number": 10,
-      "company": "State Street",
-      "title": "Model Risk Management - Quantitative Analyst - 2027 Summer Internship",
-      "provisional_role_family": "Model Risk Governance / Analytics Internship",
-      "level": "Summer 2027 internship",
-      "location": "Boston, MA",
-      "remote_policy": "Boston based; arrangement not stated",
-      "official_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/State-Street-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801343",
-      "posted_date": "Posted 2026-11-20; employer posting indexed as open 2026-12-01; deadline 2026-12-01",
+      "number": 9,
+      "company": "Federal Home Loan Bank of Indianapolis",
+      "title": "Credit and Collateral Risk Intern",
+      "provisional_role_family": "Credit / Collateral Risk Analytics Internship",
+      "level": "Ten-week summer 2027 internship; undergraduate or graduate student",
+      "location": "Indianapolis, IN",
+      "remote_policy": "Hybrid; three office days and two remote days per week",
+      "official_url": "https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Credit-and-Collateral-Risk-Intern_R635",
+      "posted_date": "Posted 2026-10-26; employer Workday link indexed as live 2026-12-02",
       "priority": "Medium",
       "resume_route": "Risk",
-      "fit_summary": "Model inventory, audit evidence, risk reporting and workflow automation connect to financial-modeling and audit analytics experience; work is governance-heavy.",
-      "eligibility_sponsorship_notes": "Accepts bachelor’s or master’s students in quantitative or analytical fields. AI governance is a topic, not an AI engineering requirement. Confirm CPT and future sponsorship policy.",
-      "recommended_next_action": "Review governance focus and December 1 deadline; confirm work authorization before any application."
+      "fit_summary": "Credit risk assessment, collateral valuation and financial analysis fit quantitative finance and risk analytics experience; this is less modeling-heavy than the market/model-risk roles.",
+      "eligibility_sponsorship_notes": "Graduate students encouraged. Posting names Finance among eligible majors; candidate has a quantitative finance degree. Confirm major interpretation, CPT and future sponsorship before pursuing.",
+      "recommended_next_action": "Review credit-risk and collateral-valuation scope and confirm degree and work authorization eligibility."
     }
   ],
-  "carry_forward_from": "2026-11-30",
+  "carry_forward_from": "2026-12-01",
   "carry_forward_count": 8,
   "new_candidate_count": 1,
-  "review_notes": "Eight roles were carried forward from the November 30 review. Santander and LSEG were removed because their stated deadlines were November 30. The FHLBank Dallas capital-markets role was previously shown on November 29; the separate State Street model-risk-governance requisition is new to this review list. Only one role is newly presented. State Street governance is an adjacent, lower-priority fallback, not quantitative model validation. Some Workday postings are indexed by employer search but not directly text-readable. December 1 is the deadline for both State Street roles. US CPT and future sponsorship require confirmation. Search stage only; job pool and dashboard remain unchanged."
+  "review_notes": "Four Hong Kong and four US roles were carried from the December 1 review after rechecking employer sources. State Street R-801342 and R-801343 were removed because their December 1 deadlines passed. State Street R-801735 and R-801739 appeared in search but their official pages now say filled, so they were excluded. FHLBank Indianapolis Credit and Collateral Risk Intern is newly added. US quota is 5 of 6: no sixth role was verified within the 45-day freshness window without using a closed, duplicate, submitted-company, ineligible or weak-fit listing. Workday pages are not directly text-readable; employer-indexed listings and the exact employer URL were checked. CPT and future sponsorship need employer confirmation. Search stage only; job pool, dashboard and application log remain unchanged. The 09:25 review cutoff has already passed at this late run; no cutoff sync was performed by the 09:00 workflow."
 }
