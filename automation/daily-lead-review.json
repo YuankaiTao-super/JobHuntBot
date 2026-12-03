@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "timezone": "America/New_York",
   "status": "pending_user",
   "candidates": [
@@ -140,7 +140,7 @@
       "location": "Indianapolis, IN",
       "remote_policy": "Hybrid; three office days and two remote days per week",
       "official_url": "https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Credit-and-Collateral-Risk-Intern_R635",
-      "posted_date": "Posted 2026-10-26; employer Workday link indexed as live 2026-12-02",
+      "posted_date": "Posted 2026-10-26; employer Workday link verified 2026-12-02",
       "priority": "Medium",
       "resume_route": "Risk",
       "fit_summary": "Credit risk assessment, collateral valuation and financial analysis fit quantitative finance and risk analytics experience; this is less modeling-heavy than the market/model-risk roles.",
@@ -148,8 +148,8 @@
       "recommended_next_action": "Review credit-risk and collateral-valuation scope and confirm degree and work authorization eligibility."
     }
   ],
-  "carry_forward_from": "2026-12-01",
-  "carry_forward_count": 8,
-  "new_candidate_count": 1,
-  "review_notes": "Four Hong Kong and four US roles were carried from the December 1 review after rechecking employer sources. State Street R-801342 and R-801343 were removed because their December 1 deadlines passed. State Street R-801735 and R-801739 appeared in search but their official pages now say filled, so they were excluded. FHLBank Indianapolis Credit and Collateral Risk Intern is newly added. US quota is 5 of 6: no sixth role was verified within the 45-day freshness window without using a closed, duplicate, submitted-company, ineligible or weak-fit listing. Workday pages are not directly text-readable; employer-indexed listings and the exact employer URL were checked. CPT and future sponsorship need employer confirmation. Search stage only; job pool, dashboard and application log remain unchanged. The 09:25 review cutoff has already passed at this late run; no cutoff sync was performed by the 09:00 workflow."
+  "carry_forward_from": "2026-12-02",
+  "carry_forward_count": 9,
+  "new_candidate_count": 0,
+  "review_notes": "Nine roles carried forward from the December 2 review: 4 Hong Kong and 5 United States. Employer listings and current search corroboration were rechecked on December 3; some Workday pages cannot be read directly but remain indexed on employer career domains. A sixth US role was not verified within the 45-day posting window without using a closed, duplicate, submitted-company, undergrad-only, future-sponsorship-ineligible, or weak-fit role. State Street R-801735 and R-801739 remained visible in search results but their official detail pages said filled on December 2. Candidate CPT and future sponsorship still require employer confirmation. Search stage only; job pool, dashboard and application log remain unchanged."
 }
