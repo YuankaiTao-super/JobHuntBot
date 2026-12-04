@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "timezone": "America/New_York",
   "status": "pending_user",
   "candidates": [
@@ -146,10 +146,26 @@
       "fit_summary": "Credit risk assessment, collateral valuation and financial analysis fit quantitative finance and risk analytics experience; this is less modeling-heavy than the market/model-risk roles.",
       "eligibility_sponsorship_notes": "Graduate students encouraged. Posting names Finance among eligible majors; candidate has a quantitative finance degree. Confirm major interpretation, CPT and future sponsorship before pursuing.",
       "recommended_next_action": "Review credit-risk and collateral-valuation scope and confirm degree and work authorization eligibility."
+    },
+    {
+      "number": 10,
+      "company": "Stevens Capital Management LP",
+      "title": "Quantitative Research Analyst Internship",
+      "provisional_role_family": "Quantitative Research / Systematic Trading Internship",
+      "level": "Undergraduate, master’s or PhD internship",
+      "location": "Radnor, PA",
+      "remote_policy": "Radnor based; exact work arrangement not stated",
+      "official_url": "https://job-boards.greenhouse.io/scm/jobs/721895",
+      "posted_date": "Listed as posted 2026-11-04 by job-board corroboration; live on employer Greenhouse 2026-12-04",
+      "priority": "High",
+      "resume_route": "Quant",
+      "fit_summary": "Empirical research on market anomalies, statistical analysis, regression and large financial datasets align with quantitative finance and Python research experience.",
+      "eligibility_sponsorship_notes": "Employer accepts master’s students and lists R, C++ and/or Python as ideal programming experience, not a mandatory C++ requirement. Employer careers board says it will consider immigration-permit assistance; confirm CPT and future sponsorship for this specific internship.",
+      "recommended_next_action": "Prioritize for quantitative research; confirm summer 2027 timing and role-specific immigration support before any application."
     }
   ],
-  "carry_forward_from": "2026-12-02",
+  "carry_forward_from": "2026-12-03",
   "carry_forward_count": 9,
-  "new_candidate_count": 0,
-  "review_notes": "Nine roles carried forward from the December 2 review: 4 Hong Kong and 5 United States. Employer listings and current search corroboration were rechecked on December 3; some Workday pages cannot be read directly but remain indexed on employer career domains. A sixth US role was not verified within the 45-day posting window without using a closed, duplicate, submitted-company, undergrad-only, future-sponsorship-ineligible, or weak-fit role. State Street R-801735 and R-801739 remained visible in search results but their official detail pages said filled on December 2. Candidate CPT and future sponsorship still require employer confirmation. Search stage only; job pool, dashboard and application log remain unchanged."
+  "new_candidate_count": 1,
+  "review_notes": "Four Hong Kong and six United States roles staged for December 4. Nine roles carried forward from the December 3 review and rechecked against employer listings or employer-domain search corroboration; several Workday detail pages remain unreadable to the browser, so their open status should be reconfirmed before any application. Stevens Capital Management is the new US quantitative-research lead, present on its official Greenhouse board on December 4 and listed as posted November 4 by job-board corroboration. Its employer board offers to consider immigration assistance, but role-specific sponsorship remains unconfirmed. Candidate CPT and future sponsorship should be confirmed with employers. Search stage only; job pool, dashboard and application log remain unchanged."
 }
