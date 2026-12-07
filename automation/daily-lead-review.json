@@ -1,9 +1,9 @@
 {
   "date": "2026-12-06",
   "timezone": "America/New_York",
-  "status": "pending_user",
+  "status": "auto_committed",
   "search_completed_at": "2026-12-06T14:16:11.759285Z",
-  "review_notes": "Only 3 new leads (1 Hong Kong, 2 United States) survived the 45-day freshness, submitted-company, existing-pool, official-source, eligibility and user exclusion checks; target is 4 Hong Kong and 6 United States. Other apparent matches were already in the pool, stale, closed, off-cycle during study, AI-heavy or at excluded companies. Do not pad. No application workflow opened.",
+  "review_notes": "Only 3 new leads (1 Hong Kong, 2 United States) survived the 45-day freshness, submitted-company, existing-pool, official-source, eligibility and user exclusion checks; target is 4 Hong Kong and 6 United States. Other apparent matches were already in the pool, stale, closed, off-cycle during study, AI-heavy or at excluded companies. Do not pad. No application workflow opened. Prior-day 09:25 cutoff was missed; auto-committed on 2026-12-07 before staging the new daily search.",
   "candidates": [
     {
       "number": 1,
@@ -53,5 +53,6 @@
       "eligibility_sponsorship_notes": "Employer asks for an undergraduate degree, which candidate holds. Verify current opening, CPT and future sponsorship; travel expectation may be material.",
       "recommended_next_action": "Confirm work authorization, travel and sponsorship before any application."
     }
-  ]
+  ],
+  "committed_at": "2026-12-07T15:05:56.816904Z"
 }
