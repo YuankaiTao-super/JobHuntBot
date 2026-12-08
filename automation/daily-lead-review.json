@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
   "timezone": "America/New_York",
-  "status": "pending_user",
+  "status": "auto_committed",
   "search_completed_at": "2026-12-07T15:13:45.176063+00:00",
-  "review_notes": "Late 09:00 search; 09:25 ET cutoff had already passed before this run began. Only 2 Hong Kong and 2 United States leads met current 45-day freshness, submitted-company, existing-pool, official-source and eligibility checks. Targets are 4 Hong Kong and 6 United States. PrimeCredit schedule requires confirmation. No application flow opened or submitted.",
+  "review_notes": "Late 09:00 search; 09:25 ET cutoff had already passed before this run began. Only 2 Hong Kong and 2 United States leads met current 45-day freshness, submitted-company, existing-pool, official-source and eligibility checks. Targets are 4 Hong Kong and 6 United States. PrimeCredit schedule requires confirmation. No application flow opened or submitted. Prior-day cutoff missed; auto-committed on 2026-12-08 before today's search.",
   "candidates": [
     {
       "number": 1,
@@ -69,5 +69,6 @@
       "eligibility_sponsorship_notes": "Minimum high-school diploma; bachelor study is preferred, not required. Confirm master-student eligibility, CPT and future sponsorship.",
       "recommended_next_action": "Confirm graduate-student eligibility and US work authorization before applying."
     }
-  ]
+  ],
+  "committed_at": "2026-12-08T14:35:53.494755+00:00"
 }
