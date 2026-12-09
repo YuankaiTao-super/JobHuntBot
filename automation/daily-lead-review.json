@@ -1,8 +1,41 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "timezone": "America/New_York",
   "status": "pending_user",
-  "search_completed_at": "2026-12-08T14:42:50+00:00",
-  "review_notes": "Late 09:00 search began after the 09:25 ET cutoff. Verified 0 Hong Kong and 0 United States new leads against the 4 HK / 6 US target. The fresh relevant listings found were existing-pool duplicates, submitted or user-excluded companies, closed or stale, bachelor's-only, sponsorship-ineligible, or required unverified AI/engineering skills. No weak or unverified roles were added. There are no candidates to confirm and no dashboard write for today. No application flow opened or submitted.",
-  "candidates": []
+  "search_completed_at": "2026-12-09T14:11:00Z",
+  "review_notes": "09:00 search verified 2 Hong Kong and 0 United States new leads against the 4 HK / 6 US target. Other current results failed the submitted-company, existing-pool duplicate, eligibility, sponsorship, freshness, location, or role-fit screens. No weak or unverified roles were added. No application flow was filled or submitted.",
+  "candidates": [
+    {
+      "number": 1,
+      "company": "Qube Research & Technologies",
+      "title": "2027 – Internship, Data Scientist",
+      "provisional_role_family": "Quantitative Research / Systematic Investment Data Science",
+      "level": "Final-year bachelor's, master's or PhD internship; 3–6 months",
+      "location": "Hong Kong or Singapore; select Hong Kong",
+      "remote_policy": "Not stated",
+      "official_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002",
+      "posted_date": "Approximately 2026-12-08; verified live 2026-12-09",
+      "priority": "High",
+      "resume_route": "Quant",
+      "fit_summary": "Systematic equity and ETF factor research, statistical testing, Python and point-in-time data align with quantitative finance and investment research experience.",
+      "eligibility_sponsorship_notes": "Current master's study eligible. Confirm Hong Kong work authorization, internship start date and whether three-month duration is available. Same company has a distinct prior role in the pool.",
+      "recommended_next_action": "Review Hong Kong location and three-month availability before any application."
+    },
+    {
+      "number": 2,
+      "company": "China Chengxin (Asia Pacific) Credit Ratings Company Limited",
+      "title": "Credit Rating Internship Program",
+      "provisional_role_family": "Credit Risk / Rating Research",
+      "level": "Undergraduate or postgraduate internship",
+      "location": "Central, Hong Kong",
+      "remote_policy": "Not stated",
+      "official_url": "https://hk.jobsdb.com/job/96374561",
+      "posted_date": "Approximately 2026-12-09; verified live 2026-12-09",
+      "priority": "Medium",
+      "resume_route": "Risk",
+      "fit_summary": "Credit rating criteria, financial statistics, research and modeling fit quantitative finance and risk-analysis training.",
+      "eligibility_sponsorship_notes": "Postgraduate study eligible. Confirm internship schedule, Hong Kong work authorization and whether Cantonese is expected; posting lists Cantonese as an advantage.",
+      "recommended_next_action": "Confirm internship dates, language expectations and Hong Kong authorization before any application."
+    }
+  ]
 }
