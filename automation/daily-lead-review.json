@@ -1,57 +1,8 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "America/New_York",
-  "status": "confirmed_committed",
-  "search_completed_at": "2026-12-10T16:35:51Z",
-  "review_notes": "Late daily search started after the 09:25 ET cutoff. Verified 3 Hong Kong and 0 United States new internships against the 4 HK / 6 US target. Fresh US quant/risk results were existing-pool duplicates, submitted-company roles, PhD-only, graduation-ineligible, sponsorship-ineligible or closed; Hong Kong alternatives failed fit or eligibility. No weak or unverified roles were added. Await user review because the scheduled cutoff had already passed before this shortlist was staged. No application was opened, filled or submitted. User confirmed in chat on 2026-12-11; synced with the overdue 2026-12-09 leads.",
-  "candidates": [
-    {
-      "number": 1,
-      "company": "Mizuho Securities Asia",
-      "title": "2027 Summer Internship Program, Risk Management (Market Risk) - Hong Kong",
-      "provisional_role_family": "Market Risk / Quantitative Risk",
-      "level": "Penultimate-year student graduating December 2027 or June 2028",
-      "location": "Hong Kong",
-      "remote_policy": "Not stated",
-      "official_url": "https://mizuhogroup.wd102.myworkdayjobs.com/en-US/External/job/Hong-Kong/XMLNAME-2027-Summer-Internship-Program--Risk-Management--Market-Risk----Hong-Kong_JR100507",
-      "posted_date": "2026-12-08",
-      "priority": "High",
-      "resume_route": "Risk",
-      "fit_summary": "Market-risk monitoring, risk reporting and Python-based tools fit quantitative finance, operations research and risk analytics.",
-      "eligibility_sponsorship_notes": "December 2027 graduation fits; Operations Research is closely related to the listed mathematics/computer-science degree requirement, but confirm acceptance and Hong Kong work authorization.",
-      "recommended_next_action": "Confirm degree eligibility and Hong Kong authorization before any application."
-    },
-    {
-      "number": 2,
-      "company": "Huatai International Financial Holdings",
-      "title": "Equity Derivatives - Quantitative Strategy Researcher - Intern",
-      "provisional_role_family": "Quantitative Research / Derivatives Strategy",
-      "level": "Recent master's graduate or up to three years of quant-research experience",
-      "location": "Hong Kong",
-      "remote_policy": "Not stated",
-      "official_url": "https://htsc.wd102.myworkdayjobs.com/en-US/Huatai_Careers/job/Hong-Kong/Equity-Derivatives---Quantitative-Strategy-Researcher---Intern_",
-      "posted_date": "Approximately 2026-12-02",
-      "priority": "High",
-      "resume_route": "Quant",
-      "fit_summary": "Equity multifactor models, allocation, CTA, statistical arbitrage, data modeling and backtesting match the candidate's quantitative-finance master's and systematic research work.",
-      "eligibility_sponsorship_notes": "Completed quantitative-finance master's in December 2025 may satisfy the recent master's graduate requirement. Deep learning is preferred, not required. Confirm internship dates and Hong Kong authorization.",
-      "recommended_next_action": "Confirm graduate eligibility, internship dates and work authorization before any application."
-    },
-    {
-      "number": 3,
-      "company": "Mizuho Securities Asia",
-      "title": "2027 Summer Internship Program, Equities - Hong Kong",
-      "provisional_role_family": "Equities Trading / Market Analytics",
-      "level": "Current bachelor's or master's student; Summer 2027",
-      "location": "Hong Kong",
-      "remote_policy": "Not stated",
-      "official_url": "https://mizuhogroup.wd102.myworkdayjobs.com/en-US/External/job/Hong-Kong/XMLNAME-2027-Summer-Internship-Program--Equities---Hong-Kong_JR100508",
-      "posted_date": "2026-12-08",
-      "priority": "Medium",
-      "resume_route": "Quant",
-      "fit_summary": "Exposure to index trading, derivatives and sales-trading supports market analytics and trading interests; the role is broader than pure quant research.",
-      "eligibility_sponsorship_notes": "Current master's study eligible. English required; Japanese and Chinese are preferred. Confirm Hong Kong work authorization and specific desk allocation.",
-      "recommended_next_action": "Review the broader trading scope and confirm internship timing before any application."
-    }
-  ]
+  "status": "pending_user",
+  "search_completed_at": "2026-12-11T14:07:57Z",
+  "review_notes": "09:00 lead-only search found 0 Hong Kong and 0 United States new roles meeting the 4 HK / 6 US target. Employer postings reviewed were already in the job pool, from companies in the submitted list or previously applied by the user, explicitly excluded companies, closed or stale, PhD-only, sponsorship-ineligible, or outside quantitative research/risk scope. A strong GF Holdings model-risk listing could not be verified on an official employer posting and was not staged. No weak or unverified roles were added. No application was opened, filled, or submitted.",
+  "candidates": []
 }
