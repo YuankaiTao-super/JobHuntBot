@@ -1,9 +1,9 @@
 {
   "date": "2026-12-10",
   "timezone": "America/New_York",
-  "status": "pending_user",
+  "status": "confirmed_committed",
   "search_completed_at": "2026-12-10T16:35:51Z",
-  "review_notes": "Late daily search started after the 09:25 ET cutoff. Verified 3 Hong Kong and 0 United States new internships against the 4 HK / 6 US target. Fresh US quant/risk results were existing-pool duplicates, submitted-company roles, PhD-only, graduation-ineligible, sponsorship-ineligible or closed; Hong Kong alternatives failed fit or eligibility. No weak or unverified roles were added. Await user review because the scheduled cutoff had already passed before this shortlist was staged. No application was opened, filled or submitted.",
+  "review_notes": "Late daily search started after the 09:25 ET cutoff. Verified 3 Hong Kong and 0 United States new internships against the 4 HK / 6 US target. Fresh US quant/risk results were existing-pool duplicates, submitted-company roles, PhD-only, graduation-ineligible, sponsorship-ineligible or closed; Hong Kong alternatives failed fit or eligibility. No weak or unverified roles were added. Await user review because the scheduled cutoff had already passed before this shortlist was staged. No application was opened, filled or submitted. User confirmed in chat on 2026-12-11; synced with the overdue 2026-12-09 leads.",
   "candidates": [
     {
       "number": 1,
