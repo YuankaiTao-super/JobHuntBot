@@ -1,8 +1,25 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "America/New_York",
   "status": "pending_user",
-  "search_completed_at": "2026-12-11T14:07:57Z",
-  "review_notes": "09:00 lead-only search found 0 Hong Kong and 0 United States new roles meeting the 4 HK / 6 US target. Employer postings reviewed were already in the job pool, from companies in the submitted list or previously applied by the user, explicitly excluded companies, closed or stale, PhD-only, sponsorship-ineligible, or outside quantitative research/risk scope. A strong GF Holdings model-risk listing could not be verified on an official employer posting and was not staged. No weak or unverified roles were added. No application was opened, filled, or submitted.",
-  "candidates": []
+  "search_completed_at": "2026-12-12T17:20:48Z",
+  "review_notes": "Daily lead-only search ran after the scheduled 09:25 ET cutoff. Verified 0 Hong Kong and 1 United States new internship against the 4 HK / 6 US target. Other results were existing-pool duplicates, submitted-company or previously applied company roles, explicit employer exclusions, closed/stale, undergrad-only or PhD-only, sponsorship-ineligible, unsupported AI requirements, or could not be verified on an official employer posting. Await user review because the cutoff passed before this shortlist was staged. No application opened, filled or submitted.",
+  "candidates": [
+    {
+      "number": 1,
+      "company": "MerQube Inc",
+      "title": "Financial Engineering Intern",
+      "provisional_role_family": "Quantitative Modeling / Financial Engineering",
+      "level": "Current bachelor’s or master’s student nearing graduation; 10-week summer internship",
+      "location": "New York, NY",
+      "remote_policy": "Not stated; New York based",
+      "official_url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
+      "posted_date": "Approximately 2026-12-07; verified open 2026-12-12",
+      "priority": "High",
+      "resume_route": "Quant",
+      "fit_summary": "Index modeling, backtesting and validation across equities, futures and options match quantitative finance, Python and investment research experience.",
+      "eligibility_sponsorship_notes": "Current Operations Research master’s study ending December 2027 fits the stated bachelor’s/master’s requirement. Posting does not state sponsorship restrictions; confirm employer-specific CPT and future sponsorship before applying.",
+      "recommended_next_action": "Review index-focused work and confirm CPT and future sponsorship before any application."
+    }
+  ]
 }
