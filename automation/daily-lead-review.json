@@ -1,25 +1,48 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "America/New_York",
   "status": "pending_user",
-  "search_completed_at": "2026-12-12T17:20:48Z",
-  "review_notes": "Daily lead-only search ran after the scheduled 09:25 ET cutoff. Verified 0 Hong Kong and 1 United States new internship against the 4 HK / 6 US target. Other results were existing-pool duplicates, submitted-company or previously applied company roles, explicit employer exclusions, closed/stale, undergrad-only or PhD-only, sponsorship-ineligible, unsupported AI requirements, or could not be verified on an official employer posting. Await user review because the cutoff passed before this shortlist was staged. No application opened, filled or submitted.",
+  "search_completed_at": "2026-12-13T16:44:53Z",
+  "review_notes": "Late daily lead-only search after the 09:25 ET cutoff. Verified 1 Hong Kong and 0 United States fresh, nonduplicate internship against the 4 HK / 6 US target. Stronger quant/risk results were existing-pool duplicates, submitted-company or previously excluded employers, closed, stale, explicit sponsorship conflicts, PhD/undergraduate-only, or lacked readable official verification. Await user review because the cutoff passed before this shortlist was staged. No application opened, filled or submitted.",
   "candidates": [
     {
       "number": 1,
-      "company": "MerQube Inc",
-      "title": "Financial Engineering Intern",
-      "provisional_role_family": "Quantitative Modeling / Financial Engineering",
-      "level": "Current bachelor’s or master’s student nearing graduation; 10-week summer internship",
-      "location": "New York, NY",
-      "remote_policy": "Not stated; New York based",
-      "official_url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
-      "posted_date": "Approximately 2026-12-07; verified open 2026-12-12",
-      "priority": "High",
-      "resume_route": "Quant",
-      "fit_summary": "Index modeling, backtesting and validation across equities, futures and options match quantitative finance, Python and investment research experience.",
-      "eligibility_sponsorship_notes": "Current Operations Research master’s study ending December 2027 fits the stated bachelor’s/master’s requirement. Posting does not state sponsorship restrictions; confirm employer-specific CPT and future sponsorship before applying.",
-      "recommended_next_action": "Review index-focused work and confirm CPT and future sponsorship before any application."
+      "company": "Schonfeld",
+      "title": "2027 Equity Middle Office Intern",
+      "provisional_role_family": "Trading Operations / Data Analytics",
+      "level": "2027 summer internship, 10 weeks",
+      "location": "Hong Kong, Hong Kong",
+      "remote_policy": "Hong Kong office; remote policy not stated",
+      "official_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346895",
+      "posted_date": "Approximately 2026-11-19; verified open 2026-12-13",
+      "priority": "Medium",
+      "resume_route": "BA",
+      "fit_summary": "Trade lifecycle, data integrity and databases offer a secondary analytics fit; Python and SQL are preferred rather than required. This is an operations role, not a quant research seat.",
+      "eligibility_sponsorship_notes": "No degree or graduation gate in the job description; the form asks about a January–Summer 2028 graduation window and Hong Kong authorization. Candidate graduates December 2027 and Hong Kong work rights are not recorded; clarify those before applying.",
+      "recommended_next_action": "Review whether the trading-operations focus is acceptable; verify Hong Kong work authorization and cohort eligibility before any application."
     }
-  ]
+  ],
+  "prior_pending_review": {
+    "date": "2026-12-12",
+    "status": "pending_user",
+    "candidates": [
+      {
+        "number": 1,
+        "company": "MerQube Inc",
+        "title": "Financial Engineering Intern",
+        "provisional_role_family": "Quantitative Modeling / Financial Engineering",
+        "level": "Current bachelor’s or master’s student nearing graduation; 10-week summer internship",
+        "location": "New York, NY",
+        "remote_policy": "Not stated; New York based",
+        "official_url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
+        "posted_date": "Approximately 2026-12-07; verified open 2026-12-12",
+        "priority": "High",
+        "resume_route": "Quant",
+        "fit_summary": "Index modeling, backtesting and validation across equities, futures and options match quantitative finance, Python and investment research experience.",
+        "eligibility_sponsorship_notes": "Current Operations Research master’s study ending December 2027 fits the stated bachelor’s/master’s requirement. Posting does not state sponsorship restrictions; confirm employer-specific CPT and future sponsorship before applying.",
+        "recommended_next_action": "Review index-focused work and confirm CPT and future sponsorship before any application."
+      }
+    ],
+    "note": "Carried forward for visibility only, not counted in the 2026-12-13 shortlist; prior staged commit preserves the original record."
+  }
 }
