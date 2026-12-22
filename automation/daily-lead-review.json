@@ -1,44 +1,66 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-22",
   "timezone": "America/New_York",
   "status": "pending_user",
-  "search_completed_at": "2026-12-18T14:07:45Z",
-  "review_notes": "09:00 lead-only search. Verified 1 Hong Kong and 1 United States newly eligible, fresh, nonduplicate roles versus 4 HK / 6 US target. Regional shortfalls: 3 HK and 5 US. Other leads were in the job pool or prior pending reviews, excluded companies, closed/stale, or failed eligibility/sponsorship requirements. No application opened, filled or submitted.",
+  "search_completed_at": "2026-12-22T18:33:51Z",
+  "review_notes": "Late 09:00 lead-only search. Verified 0 Hong Kong and 1 United States newly eligible, fresh, nonduplicate roles versus 4 HK / 6 US target. Regional shortfalls: 4 HK and 5 US. Stronger finance quant results were already in the job pool or prior pending reviews, excluded companies, stale or closed, or had explicit sponsorship/degree conflicts. The 09:25 cutoff had already passed when this run began; no auto-commit was performed. No application opened, filled or submitted.",
   "candidates": [
     {
       "number": 1,
-      "company": "Bloomberg",
-      "title": "2027 Bloomberg Intelligence Research Associate Internship - Hong Kong",
-      "provisional_role_family": "Investment Research / Quantitative Financial Analysis",
-      "level": "Summer 2027, ten weeks; December 2027 or August 2028 graduate",
-      "location": "Hong Kong",
-      "remote_policy": "Hong Kong based; arrangement not stated",
-      "official_url": "https://hk.linkedin.com/jobs/view/2027-bloomberg-intelligence-research-associate-internship-hong-kong-at-bloomberg-4503942604",
-      "posted_date": "2026-12-18",
+      "company": "Resources for the Future",
+      "title": "Summer Research Intern: Power Sector Model Development",
+      "provisional_role_family": "Operations Research / Optimization",
+      "level": "Summer 2027, 10 weeks; undergraduate or graduate student",
+      "location": "Washington, DC, United States",
+      "remote_policy": "On-site",
+      "official_url": "https://media.rff.org/documents/Internship_Description_-_Power_Sector_Modeling_2027.pdf",
+      "posted_date": "2026-12-17 (first seen); applications open through 2027-02-15",
       "priority": "Medium",
       "resume_route": "Quant",
-      "fit_summary": "Financial modeling, quantitative financial analysis, Python and research align with quantitative finance, accounting and Hong Kong quant research experience.",
-      "eligibility_sponsorship_notes": "December 2027 graduation matches. Employer-authored LinkedIn posting verified and cross-checked with live Bloomberg careers index; direct Bloomberg Avature URL was unavailable. Confirm Hong Kong work authorization and practical GenAI research-tool familiarity.",
-      "recommended_next_action": "Review investment-research scope and verify the Bloomberg careers link and Hong Kong work authorization before considering any application."
-    },
-    {
-      "number": 2,
-      "company": "Schonfeld",
-      "title": "2027 Quantitative Research Intern",
-      "provisional_role_family": "Quantitative Research / Systematic Trading",
-      "level": "Summer 2027, approximately ten weeks; bachelor, master or PhD student",
-      "location": "Greenwich, CT, United States",
-      "remote_policy": "On-site Greenwich office",
-      "official_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
-      "posted_date": "2026-12-17",
-      "priority": "High",
-      "resume_route": "Quant",
-      "fit_summary": "Predictive-signal research, time-series statistics, model validation and risk analytics match quant research and backtesting experience.",
-      "eligibility_sponsorship_notes": "Master students are eligible. No explicit current or future sponsorship exclusion in the official posting; confirm CPT and future sponsorship. Distinct requisition and location from the existing Austin posting.",
-      "recommended_next_action": "Review role and work authorization before considering any application."
+      "fit_summary": "Electricity-sector simulation, Python, large datasets and optimization directly match operations research, quantitative modeling and data pipeline experience; adjacent to finance-focused quant roles.",
+      "eligibility_sponsorship_notes": "Graduate students with Python and data skills are encouraged. Official posting does not state sponsorship policy; confirm CPT support and future sponsorship before any application. On-site office requires proof of COVID vaccination, which must be confirmed.",
+      "recommended_next_action": "Review energy-policy research interest, vaccination requirement and work authorization before considering any application."
     }
   ],
   "prior_pending_reviews": [
+    {
+      "date": "2026-12-18",
+      "status": "pending_user",
+      "candidates": [
+        {
+          "number": 1,
+          "company": "Bloomberg",
+          "title": "2027 Bloomberg Intelligence Research Associate Internship - Hong Kong",
+          "provisional_role_family": "Investment Research / Quantitative Financial Analysis",
+          "level": "Summer 2027, ten weeks; December 2027 or August 2028 graduate",
+          "location": "Hong Kong",
+          "remote_policy": "Hong Kong based; arrangement not stated",
+          "official_url": "https://hk.linkedin.com/jobs/view/2027-bloomberg-intelligence-research-associate-internship-hong-kong-at-bloomberg-4503942604",
+          "posted_date": "2026-12-18",
+          "priority": "Medium",
+          "resume_route": "Quant",
+          "fit_summary": "Financial modeling, quantitative financial analysis, Python and research align with quantitative finance, accounting and Hong Kong quant research experience.",
+          "eligibility_sponsorship_notes": "December 2027 graduation matches. Employer-authored LinkedIn posting verified and cross-checked with live Bloomberg careers index; direct Bloomberg Avature URL was unavailable. Confirm Hong Kong work authorization and practical GenAI research-tool familiarity.",
+          "recommended_next_action": "Review investment-research scope and verify the Bloomberg careers link and Hong Kong work authorization before considering any application."
+        },
+        {
+          "number": 2,
+          "company": "Schonfeld",
+          "title": "2027 Quantitative Research Intern",
+          "provisional_role_family": "Quantitative Research / Systematic Trading",
+          "level": "Summer 2027, approximately ten weeks; bachelor, master or PhD student",
+          "location": "Greenwich, CT, United States",
+          "remote_policy": "On-site Greenwich office",
+          "official_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
+          "posted_date": "2026-12-17",
+          "priority": "High",
+          "resume_route": "Quant",
+          "fit_summary": "Predictive-signal research, time-series statistics, model validation and risk analytics match quant research and backtesting experience.",
+          "eligibility_sponsorship_notes": "Master students are eligible. No explicit current or future sponsorship exclusion in the official posting; confirm CPT and future sponsorship. Distinct requisition and location from the existing Austin posting.",
+          "recommended_next_action": "Review role and work authorization before considering any application."
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "status": "pending_user",
