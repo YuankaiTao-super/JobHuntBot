@@ -1,11 +1,33 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "timezone": "America/New_York",
   "status": "pending_user",
-  "search_completed_at": "2026-12-23T15:31:56Z",
-  "review_notes": "Late 09:00 lead-only search. Verified 0 Hong Kong and 0 United States newly eligible, fresh, nonduplicate roles versus 4 HK / 6 US target. Stronger matches were in the job pool or prior pending reviews, excluded companies, stale or closed, required undergraduate/PhD status, or had explicit sponsorship conflicts. The 09:25 cutoff had already passed when this run began; no auto-commit was performed. No application opened, filled or submitted.",
-  "candidates": [],
+  "search_completed_at": "2026-12-24T15:26:45Z",
+  "review_notes": "Late 09:00 lead-only search. Verified 0 Hong Kong and 1 United States newly eligible, fresh, nonduplicate role versus 4 HK / 6 US target. Regional shortfalls: 4 HK and 5 US. Other findings were already in the job pool or prior pending reviews, in submitted or user-excluded companies, stale/closed, or failed sponsorship, degree or technical requirements. The 09:25 cutoff had already passed when this run began; no auto-commit was performed. No application opened, filled or submitted.",
+  "candidates": [
+    {
+      "number": 1,
+      "company": "Qube Research & Technologies (Q-Tx LLC)",
+      "title": "2027 - Internship, Quantitative Research",
+      "provisional_role_family": "Quantitative Research / Commodities Trading",
+      "level": "2027 internship; advanced-degree student; duration not stated",
+      "location": "Houston, TX, United States",
+      "remote_policy": "Houston based; work arrangement not stated",
+      "official_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+      "posted_date": "2026-12-23",
+      "priority": "High",
+      "resume_route": "Quant",
+      "fit_summary": "Predictive-signal research on large datasets, statistics, machine learning and commodities markets match the candidate quant hedge-fund research and backtesting experience.",
+      "eligibility_sponsorship_notes": "Advanced quantitative degree and Python meet the published skills; C++ and C# are examples of alternative coding languages, not required together. Official posting asks about future sponsorship but states no explicit exclusion. Confirm internship timing, CPT and future sponsorship. Candidate already has other QRT roles in the pool, including self-submitted ones; review multi-application limits before applying.",
+      "recommended_next_action": "Review the distinct Houston Q-Tx research opening and existing QRT application history before any application."
+    }
+  ],
   "prior_pending_reviews": [
+    {
+      "date": "2026-12-23",
+      "status": "pending_user",
+      "candidates": []
+    },
     {
       "date": "2026-12-22",
       "status": "pending_user",
