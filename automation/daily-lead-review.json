@@ -1,11 +1,16 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "timezone": "America/New_York",
   "status": "pending_user",
-  "search_completed_at": "2026-12-25T17:21:04Z",
-  "review_notes": "Late 09:00 lead-only search. Verified 0 Hong Kong and 0 United States newly eligible, fresh, nonduplicate roles versus 4 HK / 6 US target. Regional shortfalls: 4 HK and 6 US. The best new US postings required a completed degree or bachelor enrollment and/or excluded visa sponsorship; other findings were already in the job pool or prior pending reviews, in submitted/user-excluded companies, outside regions, or lacked a verifiable official posting. The 09:25 cutoff had passed before this run; no auto-commit performed. No application opened, filled, or submitted.",
+  "search_completed_at": "2026-12-26T15:35:08Z",
+  "review_notes": "Late 09:00 lead-only search. Verified 0 Hong Kong and 0 United States newly eligible, fresh, nonduplicate roles versus 4 HK / 6 US target. Regional shortfalls: 4 HK and 6 US. Official postings found were already in the job pool or prior pending reviews, at submitted/user-excluded companies, or failed degree, sponsorship, freshness or quantitative-fit requirements. No application opened, filled, or submitted. The 09:25 cutoff had already passed; no auto-commit performed.",
   "candidates": [],
   "prior_pending_reviews": [
+    {
+      "date": "2026-12-25",
+      "status": "pending_user",
+      "candidates": []
+    },
     {
       "date": "2026-12-24",
       "status": "pending_user",
