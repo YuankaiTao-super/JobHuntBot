@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1792969336.76045 "CV_Yuankai_Tao_Data.tex" "CV_Yuankai_Tao_Data.pdf" "CV_Yuankai_Tao_Data" 1792969337.48219 0
+["pdflatex"] 1798557633.71259 "e:/VS Code Projects/JobHuntBot/my-materials/Data/CV_Yuankai_Tao_Data.tex" "CV_Yuankai_Tao_Data.pdf" "CV_Yuankai_Tao_Data" 1798557634.89539 0
   "../original_CV/resume.cls" 1788121814 4797 2f9fff0a289c0cb454436edafcbcbff3 ""
-  "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1791928298 85215 d4d5b9faafd5f0f6bc270cc175dd43fe ""
+  "C:/Users/Administrator/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794880151 85215 d4d5b9faafd5f0f6bc270cc175dd43fe ""
   "C:/Users/Administrator/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1791661951 13354186 bc6fbcb93005d2e515bf2cf84ccc1b52 ""
   "C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmbx10.tfm" 1136765053 1328 c834bbb027764024c09d3d2bf908b5f0 ""
   "C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/tfm/public/cm/cmbx12.tfm" 1136765053 1324 c910af8c371558dc20f2d7822f66fe64 ""
@@ -73,9 +73,10 @@
   "C:/Users/Administrator/AppData/Local/Programs/MiKTeX/tex/latex/tools/tabularx.sty" 1761901070 7243 a2c17f18e2c9b702b84fad03d5f9c78b ""
   "C:/Users/Administrator/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/Administrator/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "CV_Yuankai_Tao_Data.aux" 1792969337 162 87159b23cce7c2b923b11c85495bbd6d "pdflatex"
-  "CV_Yuankai_Tao_Data.out" 1792969337 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "CV_Yuankai_Tao_Data.tex" 1792969328 8780 34c1d60ef0f31f0bd0cb87992b53804f ""
+  "CV_Yuankai_Tao_Data.aux" 1798557634 162 87159b23cce7c2b923b11c85495bbd6d "pdflatex"
+  "CV_Yuankai_Tao_Data.out" 1798557634 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "CV_Yuankai_Tao_Data.tex" 1798557632 8727 03376eda25542799aa4aacce886b1269 ""
+  "e:/VS Code Projects/JobHuntBot/my-materials/Data/CV_Yuankai_Tao_Data.tex" 1798557632 8727 03376eda25542799aa4aacce886b1269 ""
   (generated)
   "CV_Yuankai_Tao_Data.aux"
   "CV_Yuankai_Tao_Data.log"

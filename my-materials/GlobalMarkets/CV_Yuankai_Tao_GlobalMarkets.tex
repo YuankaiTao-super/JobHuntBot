@@ -1,0 +1,135 @@
+\documentclass{resume} % Use the custom resume.cls style
+\usepackage{enumitem}
+\usepackage[utf8]{inputenc}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[backend=biber, style=ieee, sorting=none]{biblatex}
+\usepackage{fontawesome} 
+\usepackage{array,tabularx} 
+\usepackage{fancyhdr}
+\addbibresource{references.bib}
+\usepackage[left=0.50in,top=0.55in,right=0.50in,bottom=0.45in]{geometry} % Document margins
+
+\pagestyle{fancy}
+\fancyhf{} % 1. 先清空所有的页眉和页脚
+\fancyhead[R]{YUANKAI TAO - Page \thepage} % 2. 设置右上角[R]的页眉
+\renewcommand{\headrulewidth}{0pt} % 3. (可选) 移除页眉下的横线，让它更干净
+
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\setlist[itemize]{leftmargin=*}
+\name{Yuankai Tao} % Your name
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%Icon link%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\address{Email: \href{mailto:yuankaitao0909@gmail.com}{yuankaitao0909@gmail.com} \quad \textbar \quad
+Tel: \href{tel:+1 470 658 3699}{+1 470 658 3699} \quad \textbar \quad
+\href{https://github.com/YuankaiTao-super}{GitHub} \quad \textbar \quad
+\href{https://yuankaitao-super.github.io/}{Homepage}}
+
+
+\definecolor{UC San Diego Blue}{RGB}{0, 50, 95}
+
+\renewcommand{\sectionskip}{\vspace{0.10cm}}        % 原来可能是 0.5cm
+\renewcommand{\sectionlineskip}{\vspace{0.10cm}} 
+
+\renewenvironment{rSection}[1]{
+\sectionskip
+\textcolor{UC San Diego Blue}{\textbf{\large\bfseries\MakeUppercase{#1}}}
+
+% \textcolor{UC San Diego Blue}{\textbf{\MakeUppercase{#1}}}
+\sectionlineskip
+\hrule
+\begin{list}{}{
+\setlength{\leftmargin}{0em}
+}
+\item[]
+}{
+\end{list}
+}
+
+
+\setlength{\parindent}{0pt}
+\begin{document}
+\thispagestyle{empty}
+
+\begin{rSection}{EDUCATION}
+{\bf Georgia Institute of Technology} \hfill {\em Aug 2026} | {\em Dec 2027}
+\\ \textit{M.S. in Operations Research, Stewart School of Industrial and Systems Engineering} \hfill \textit{} \\
+\textbf{Selected Coursework:} Computational Statistics, Computational Data Analysis, Simulation \\
+{\bf University of California, San Diego} \hfill {\em Sep 2024} | {\em Dec 2025}
+\\ \textit{M.S. in Quantitative Finance, Rady School of Management} \hfill \textit{GPA:} 3.84/4.0 \\
+\textbf{Selected Coursework:} Investment Analysis, Computational Finance Methods, Financial Statement Analysis \\
+{\bf Zhongnan University of Economics and Law} \hfill {\em Sep 2020} | {\em Jun 2024}
+\\ \textit{B.S. in Management, School of Accounting and Finance} \hfill \textit{GPA:} 3.63/4.0 \\
+\textbf{Selected Coursework:} Financial Reporting, Audit \& Assurance, Probability \& Statistics, Python Programming
+
+\begin{rSection}{TECHNICAL SKILLS} \itemsep -2pt
+\begin{tabularx}{\textwidth}{@{} >{\bfseries}l >{\raggedleft\arraybackslash}X @{}}
+Markets \& Products & Commodity Futures, Municipal Bonds, Fixed Income Pricing \\
+Risk \& Strategy & VaR, Greeks, Delta Hedging, Volatility Modeling, Signal Research, Backtesting \\
+Programming \& Tools & Python, SQL, MATLAB, Wind, Excel, PowerPoint, Git, Linux, Bloomberg \\
+\end{tabularx}
+\end{rSection}
+
+\begin{rSection}{PROFESSIONAL EXPERIENCE}
+\noindent
+\textbf{Guangdong Hedge Fund Investment Management Co., Ltd.} \hfill {\em May 2026} | {\em Jul 2026} \\
+Quantitative Research Intern \hfill \textit{Quantitative Strategy Department} $|$ \textit{Guangdong, China} \\[4pt]
+$\bullet$ Developed a cross-sectional commodity futures strategy with monthly rebalancing and rolling LightGBM retraining. After transaction costs, the strategy achieved an annualized Sharpe ratio of 1.794 in backtests, compared with 1.442 for the benchmark.\\[1.5pt]
+$\bullet$ Built and backtested 17 VaR and CVaR models for metals futures using volatility estimates from GARCH and other models. Applied semivariance to distinguish risks in long and short momentum positions.\\[1.5pt]
+$\bullet$ Evaluated 278 features across 69 commodities over 1- to 20-day forecast horizons. Compared the predictive accuracy and trading performance of tree-based models and neural networks using momentum, volatility, liquidity, volume and open interest data.
+
+\textbf{VariFlight Technology} \hfill {\em Jul 2025} | {\em Sep 2025} \\
+Data Analyst Intern \hfill \textit{Data Development Department} $|$ \textit{Anhui, China} \\[4pt]
+$\bullet$ Automated the collection of civil aviation statistics from more than 600 regulatory reports and 500 web pages published by the Civil Aviation Administration of China.\\[1.5pt]
+$\bullet$ Used Python, Camelot and optical character recognition to extract tables from PDFs and images, converting inconsistent source formats into structured datasets for model training.
+
+\textbf{Haitong Securities} \hfill {\em Jan 2024} | {\em May 2024} \\
+Investment Analyst Intern \hfill \textit{Investment Banking Department} $|$ \textit{Shanghai, China} \\[4pt]
+$\bullet$ Conducted IPO due diligence using Wind, corporate filings and industry reports. Assessed client creditworthiness and investigated unusual changes in sales and procurement.\\[1.5pt]
+$\bullet$ Benchmarked R\&D spending and operating expenses against industry peers. Summarized the drivers of cost differences and recommended areas for further review in IPO filings.
+
+\textbf{Ernst \& Young} \hfill {\em Dec 2022} | {\em Feb 2023} \\
+Assurance Intern \hfill \textit{Financial Services Office (FSO)} $|$ \textit{Beijing, China} \\[4pt]
+$\bullet$ Reviewed intercompany and investment transactions as part of the audit of Hyundai Motor Finance Company. Investigated significant variances in the underlying financial data.
+\end{rSection}
+\end{rSection}
+
+\newpage
+\begin{rSection}{SELECTED PROJECTS}
+
+\noindent
+\href{https://github.com/YuankaiTao-super/Capstone_FMS_2025}{\textbf{UCSD / FMSbonds, Inc. 2025 Capstone Project}} \hfill {\em Aug 2025} | {\em Dec 2025}\\
+\textit{Team Lead} $|$ \textit{Municipal Bond Pricing, Yield Analysis \& Risk Assessment}\\[4pt]
+$\bullet$ Developed a screening framework for municipal bonds that flagged credit, structural, sector, tax and interest rate risks alongside data quality issues.\\[1.5pt]
+$\bullet$ Rewrote the numerical solver for bond yields using Numba's just-in-time compiler, reducing computation time per bond from 1.57 ms to 7.5 $\mu$s (210$\times$ faster).\\[1.5pt]
+$\bullet$ Cached frequently requested cash flows to avoid rebuilding identical payment schedules. Reduced per-bond processing time from 1.17 ms to 0.13 ms (9$\times$ faster).
+
+\noindent
+\href{https://github.com/YuankaiTao-super/Kaggle2024-Jane-Street-Real-Time-Market-Data-Forecasting}{\textbf{Kaggle Jane Street Market Prediction Competition}} \hfill \textit{Silver Medal}\\
+$\bullet$ Engineered lagged and rolling features from 47 million intraday observations and implemented real-time inference using Kaggle's streaming API.\\[1.5pt]
+$\bullet$ Co-developed an ensemble of XGBoost, Ridge and neural networks that ranked 94th of 3,757 (top 2.5\%).
+\end{rSection}
+
+\begin{rSection}{RESEARCH EXPERIENCE}
+\noindent
+\textbf{\href{https://github.com/YuankaiTao-super/Construction-of-Comparable-Housing-Variables}{Research Assistant for Professor Franklin Qian, UNC-Chapel Hill}} \hfill {\em Mar 2025} | {\em Jan 2026}\\[4pt]
+$\bullet$ Processed 76 million housing records using Python and PostGIS on Google Cloud.\\[1.5pt]
+$\bullet$ Parallelized matching by location and property characteristics to identify comparable homes roughly 50$\times$ faster.
+\end{rSection}
+
+\begin{rSection}{Certifications \& Honors}
+\begin{tabularx}{\textwidth}{@{} >{\raggedright\arraybackslash}X >{\raggedleft\arraybackslash\hyphenpenalty=10000\exhyphenpenalty=10000}p{4.8cm} @{}}
+Deep Learning Specialization (5-Course Certificate) & Coursera, DeepLearning.AI \\
+Algorithms and Data Structures Certificate (6-Course Certificate) & Coursera, UC San Diego \\
+Beta Gamma Sigma (Top 20\% of graduating class) & UCSD, {\em 2024 --- 2025}
+\end{tabularx}
+\end{rSection}
+
+\end{document}
+
+
