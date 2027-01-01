@@ -1,11 +1,33 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "America/New_York",
   "status": "pending_user",
-  "search_completed_at": "2026-12-31T14:56:22Z",
-  "review_notes": "Late 09:00 lead-only search. Verified 0 Hong Kong and 0 United States newly eligible, fresh, nonduplicate roles versus 4 HK / 6 US target. Regional shortfalls: 4 HK and 6 US. Recent official listings were already in the job pool or prior pending reviews, at submitted/user-excluded companies, closed, or failed degree, schedule, work-authorization or sponsorship requirements. The 09:25 cutoff had passed; no auto-commit performed. No application opened, filled, or submitted.",
-  "candidates": [],
+  "search_completed_at": "2027-01-01T18:01:01Z",
+  "review_notes": "Late 09:00 lead-only search. Verified 1 Hong Kong and 0 United States newly eligible, fresh, nonduplicate roles versus 4 HK / 6 US target. Regional shortfalls: 3 HK and 6 US. Many other official listings were already in the job pool or prior pending reviews, at submitted/user-excluded companies, stale, or conflicted with degree, work authorization or sponsorship requirements. The 09:25 cutoff had passed; no auto-commit performed. No application opened, filled, or submitted.",
+  "candidates": [
+    {
+      "number": 1,
+      "company": "Citadel",
+      "title": "Quantitative Research Analyst Intern - BS/MS (Asia)",
+      "provisional_role_family": "Quantitative Research / Systematic Trading",
+      "level": "Bachelor or master student; 11-week internship",
+      "location": "Hong Kong (also Singapore)",
+      "remote_policy": "Not stated",
+      "official_url": "https://www.citadel.com/careers/details/quantitative-research-analyst-intern-bs-ms-asia/",
+      "posted_date": "Official posting does not state date; first seen 2026-12-05 by third-party tracker; official internship board verified open 2027-01-01",
+      "priority": "High",
+      "resume_route": "Quant",
+      "fit_summary": "Model development, backtesting, statistical signal research and Python match the candidate quantitative-finance, operations-research and trading-research background.",
+      "eligibility_sponsorship_notes": "Bachelor or master degree in a quantitative field; Python, R or C++ are alternatives, so C++ is not required. Official posting does not state Hong Kong work authorization or sponsorship. Confirm eligibility and June-August availability before any application.",
+      "recommended_next_action": "Review Hong Kong location eligibility and summer timing; do not enter an application flow without a separate application request."
+    }
+  ],
   "prior_pending_reviews": [
+    {
+      "date": "2026-12-31",
+      "status": "pending_user",
+      "candidates": []
+    },
     {
       "date": "2026-12-30",
       "status": "pending_user",
